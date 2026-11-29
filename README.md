@@ -101,7 +101,3 @@ Interactive dashboard is available in **`Visualization/Insightcart Dashboard.pbi
 
 ---
 
-## 👤 Author
-
-**Omprakash Mohanty**
-**B.Tech (NIT ROURKELA)**
